@@ -3037,6 +3037,12 @@ externalElasticsearch:
 # - these configs applies only if `externalSecret.enabled` is true
 # - when enabled, the built-in Secret resources will be replaced by ExternalSecret resources
 ###################################
+# Whether to render the component native Secrets (api, worker, sandbox, plugin-daemon).
+# When false, the chart relies on an external secret provider (e.g. the parent chart's
+# ExternalSecrets) and does not emit plain Secret resources.
+secrets:
+  enabled: true
+
 externalSecret:
   enabled: false
 
